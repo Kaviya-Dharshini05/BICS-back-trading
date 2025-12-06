@@ -1,0 +1,295 @@
+{
+  "saved_date": "2025-12-06T11:35:51.279122",
+  "total_stocks": 15,
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "TSLA",
+    "NVDA",
+    "JPM",
+    "V",
+    "JNJ",
+    "WMT",
+    "PG",
+    "MA",
+    "UNH",
+    "HD"
+  ],
+  "date_ranges": {
+    "AAPL": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "MSFT": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "GOOGL": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "AMZN": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "META": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "TSLA": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "NVDA": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "JPM": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "V": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "JNJ": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "WMT": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "PG": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "MA": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "UNH": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    },
+    "HD": {
+      "start": "2021-01-05",
+      "end": "2025-12-05",
+      "total_rows": 1237
+    }
+  },
+  "data_info": {
+    "AAPL": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "MSFT": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "GOOGL": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "AMZN": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "META": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "TSLA": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "NVDA": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "JPM": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "V": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "JNJ": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "WMT": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "PG": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "MA": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "UNH": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    },
+    "HD": {
+      "columns": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume",
+        "SMA",
+        "RSI",
+        "Daily_Return"
+      ],
+      "memory_usage_mb": 0.08
+    }
+  }
+}
